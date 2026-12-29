@@ -1,0 +1,7 @@
+name: visual_source_audit
+version: 0.1.0
+authors:
+  - Face Lookup Team
+description: Normalize visual-search match states, validate public source URLs, and summarize review queues without claiming identity verification.
+crystal: ">= 1.14.0, < 2.0.0"
+license: MIT
